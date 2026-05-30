@@ -1,0 +1,18 @@
+<!DOCTYPE suite SYSTEM
+        "https://testng.org/testng-1.0.dtd">
+
+<suite name="ParallelFeatureSuite"
+       parallel="classes"
+       thread-count="3">
+
+    <test name="FeatureExecution">
+
+        <packages>
+
+            <package name="parallel"/>
+
+        </packages>
+
+    </test>
+
+</suite>
